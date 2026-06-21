@@ -6,22 +6,9 @@ import useGet from "../hooks/useGet";
 import usePost from "../hooks/usePost";
 import useHandleDownloadExcel from "../hooks/useHandleDownloadExcel";
 import toast, { Toaster } from "react-hot-toast";
+import { styles } from "./styles";
 
-const styles = {
-  mainContainer: {
-    display: "flex",
-    flexDirection: "column",
-    alignItems: "center",
-  },
-  uppercontainer: {
-    height: "20rem",
-    display: "flex",
-    alignItems: "center",
-    gap: "2rem",
-    justifyContent: "center",
-    flexWrap: "wrap",
-  },
-};
+
 
 const Content = () => {
   const [showSendButton, setshowSendButton] = useState(false);
